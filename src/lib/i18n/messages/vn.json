@@ -1,0 +1,13 @@
+{
+  "navbar": {
+    "home": "Trang chủ",
+    "properties": "Nhà đất",
+    "services": "Dịch vụ",
+    "documents": "Tài liệu",
+    "market": "Thị trường",
+    "news": "Tin tức",
+    "about": "Giới thiệu",
+    "login": "Đăng nhập",
+    "register": "Đăng ký"
+  }
+}

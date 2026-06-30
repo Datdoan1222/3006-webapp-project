@@ -1,0 +1,13 @@
+{
+  "navbar": {
+    "home": "Home",
+    "properties": "Properties",
+    "services": "Services",
+    "documents": "Documents",
+    "market": "Market",
+    "news": "News",
+    "about": "About",
+    "login": "Login",
+    "register": "Register"
+  }
+}
