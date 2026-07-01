@@ -9,5 +9,32 @@
     "about": "About",
     "login": "Login",
     "register": "Register"
+  },
+  "bannerSection": {
+    "badge": "Real Estate Agent · Professional",
+    "title": "Optimal & Comprehensive Manufacturing Space Solutions",
+    "description": "The leading platform for trading and consulting on Buying - Selling, Renting Warehouses and Industrial Land.",
+    "stats": {
+      "properties": {
+        "value": "500",
+        "label": "Properties"
+      },
+      "customers": {
+        "value": "200",
+        "label": "Customers"
+      },
+      "experience": {
+        "value": "10",
+        "label": "Years of Experience"
+      }
+    },
+    "tabs": {
+      "buy": "Buy",
+      "rent": "Rent"
+    },
+    "search": {
+      "placeholder": "Search by area, warehouse type, industrial land...",
+      "button": "Search"
+    }
   }
 }

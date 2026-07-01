@@ -13,8 +13,10 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
+import { useTranslations } from "next-intl";
 
 export default function Navbar() {
+  const t = useTranslations("navbar");
   return (
     <header className="sticky top-0 z-50 border-b bg-white/80 backdrop-blur">
       <div className="container mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -85,7 +87,7 @@ export default function Navbar() {
               variant="ghost"
               asChild
             >
-              <Link href="/login">Đăng nhập</Link>
+              <Link href="/login">{t("login")}</Link>
             </Button>
 
             <Button
@@ -93,7 +95,7 @@ export default function Navbar() {
               size="lg"
               asChild
             >
-              <Link href="/register">Đăng ký</Link>
+              <Link href="/register">{t("register")}</Link>
             </Button>
           </div>
         </div>

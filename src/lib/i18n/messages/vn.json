@@ -9,5 +9,32 @@
     "about": "Giới thiệu",
     "login": "Đăng nhập",
     "register": "Đăng ký"
+  },
+  "bannerSection": {
+    "badge": "Real Estate Agent · Chuyên Nghiệp",
+    "title": "Giải pháp không gian sản xuất Tối Ưu & Toàn Diện",
+    "description": "Chuyên trang giao dịch, tư vấn Mua Bán - Cho Thuê Nhà Xưởng và Đất Công Nghiệp hàng đầu.",
+    "stats": {
+      "properties": {
+        "value": "500+",
+        "label": "Bất Động Sản"
+      },
+      "customers": {
+        "value": "200+",
+        "label": "Khách Hàng"
+      },
+      "experience": {
+        "value": "10+",
+        "label": "Năm Kinh Nghiệm"
+      }
+    },
+    "tabs": {
+      "buy": "Mua Bán",
+      "rent": "Cho Thuê"
+    },
+    "search": {
+      "placeholder": "Tìm theo khu vực, loại hình nhà xưởng, đất công nghiệp...",
+      "button": "Tìm Kiếm"
+    }
   }
 }
